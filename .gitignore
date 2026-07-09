@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Test / coverage artifacts
+.coverage
+.pytest_cache/
+
+# Local databases (regenerated)
+*.db
+.venvbinactivate
